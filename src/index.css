@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* إضافات جمالية */
+body {
+  @apply transition-colors duration-500;
+}
